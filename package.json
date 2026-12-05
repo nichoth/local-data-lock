@@ -26,7 +26,7 @@
 	"devDependencies": {
 		"micromatch": "~4.0.5",
 		"recursive-readdir-sync": "~1.0.6",
-		"terser": "~5.29.2"
+		"terser": "~5.51.4"
 	},
 	"repository": {
 		"type": "git",
